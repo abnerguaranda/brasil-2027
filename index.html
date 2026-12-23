@@ -82,6 +82,10 @@ nav.pie a[aria-current]{background:var(--lime);color:var(--dark);padding:0 18px}
 .k{font-style:normal;font-weight:700;color:var(--ac)}.dj .k{color:var(--lime)}
 .linea .g>time,.clave>time,.precio b,.doble b,.extra b{color:var(--ac)}.clave>time{font-weight:700}.linea>li.clave:before{background:var(--ac)}.clave svg{color:var(--ac)}
 .tag.si{color:var(--ac);box-shadow:inset 0 0 0 1.5px var(--ac)}
+.slides{position:absolute;inset:0}.slides img{position:absolute;inset:0;opacity:0;transition:opacity 1.2s}.slides .on{opacity:1}
+.pausa{position:absolute;z-index:2;top:max(12px,env(safe-area-inset-top));right:12px;width:44px;height:44px;border:0;border-radius:50%;background:#0d1f1b99;color:#fff;display:grid;place-items:center}
+.reg{font-size:15px;color:var(--mut)}.reg[hidden]{display:none}.reg button{border:0;background:none;padding:8px 0;font-weight:700;text-decoration:underline;text-underline-offset:3px;color:var(--ac)}.extra .elige{width:100%;margin-top:6px}
+dialog{border:0;border-radius:28px;background:var(--bg);color:var(--ink);padding:24px;width:min(92vw,400px)}dialog::backdrop{background:#0d1f1bcc}dialog form{display:grid;gap:12px}dialog p{color:var(--mut)}dialog label{font-weight:600;font-size:15px}dialog input{font:inherit;font-size:17px;min-height:50px;padding:0 16px;border-radius:16px;border:1.5px solid var(--mut);background:var(--soft);color:var(--ink);width:100%}
 </style><meta name="robots" content="noindex"></head><body>
 <main id="app"></main>
 <nav class="pie" id="pie" aria-label="Secciones"></nav>

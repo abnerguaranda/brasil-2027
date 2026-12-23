@@ -11,6 +11,10 @@ const SPIRIT = 'https://www.fairmont.com/es/hotels/rio-de-janeiro/fairmont-rio-d
 // plan: en orden cronológico. Con "fotos" es actividad principal; con "i" es un detalle (comida, traslado, descanso);
 // con "op" es un grupo de opciones; con "dj" es el aviso del Pão de Açúcar.
 // *texto* se resalta en color. clave:1 resalta la hora.
+// Fotos que rotan en el inicio.
+const PORTADA = ['cristo', 'voley3', 'dois1', 'sel1', 'heli2', 'arp2', 'bondinho2'];
+// Dirección que guarda nombres y elecciones. Vacía: se usa el botón de WhatsApp.
+const REGISTRO = '';
 const DIAS = [
  {n:1, d:'Viernes 21', corto:'Vie', num:21, foto:'copanoche', titulo:'Llegada a Río y cena con vista',
   lead:'Aterrizamos, dejamos maletas y *brindamos la primera noche frente a Copacabana*.',
