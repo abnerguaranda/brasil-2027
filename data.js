@@ -15,6 +15,8 @@ const SPIRIT = 'https://www.fairmont.com/es/hotels/rio-de-janeiro/fairmont-rio-d
 const PORTADA = ['cristo', 'voley3', 'dois1', 'sel1', 'heli2', 'arp2', 'bondinho2'];
 // Dirección que guarda nombres y elecciones. Vacía: se usa el botón de WhatsApp.
 const REGISTRO = 'https://script.google.com/macros/s/AKfycbwsncXX5WEN67OKE_ejMQGRhdBnbRmnf5sCsw0vrekU2fvS6r9GDr0l-Adf4QzzVckc/exec';
+// Lo que cada persona tiene que decidir: [clave, nombre, día].
+const DECIDE = [['sup', 'Paddleboard al amanecer', 4], ['marina', 'Cómo llegar al yate', 6], ['heli', 'Vuelo en helicóptero', 7], ['dron', 'Video con dron en Rocinha', 7], ['vie', 'Plan del último día', 8]];
 const DIAS = [
  {n:1, d:'Viernes 21', corto:'Vie', num:21, foto:'copanoche', titulo:'Llegada a Río y cena con vista',
   lead:'Aterrizamos, dejamos maletas y *brindamos la primera noche frente a Copacabana*.',
@@ -107,7 +109,7 @@ const DIAS = [
    {i:'auto',clave:1,h:'03:00',t:'Salida hacia Vidigal',x:'20–40 min en auto'},
    {h:'Amanecer',t:'Morro Dois Irmãos',fotos:['dois1','dois2','dois3','dois4'],x:'Mototaxi por Vidigal y cerca de una hora de caminata, de nivel medio. Arriba: *Ipanema, Leblon y la laguna a tus pies*.',brl:150,por:'por persona · precio de 2025',incluye:['Guía','Fotos de cortesía'],falta:'Precio 2027 y punto de encuentro',l:[['chat','WhatsApp','https://wa.me/5521991163438'],['web','Operador','https://www.instagram.com/rioup.tours/'],['mapa','Mapa',mapa('Estrada do Vidigal 553, Rio de Janeiro')],['video','TikTok','https://www.tiktok.com/@ton_tavares/video/7350842116777463045']]},
    {i:'cafe',h:'07:30',t:'Regreso, desayuno y cambio de ropa'},
-   {h:'09:00',t:'Vuelo en helicóptero',fotos:['heli1','heli2','heli3','heli4'],x:'*Unos 20 minutos* sobre Barra, São Conrado, Leblon, Ipanema, el Cristo y la selva de Tijuca. Con traslado y embarque, hasta las 11:00.',brl:850,por:'por persona',falta:'Reconfirmar precio y helipuerto',l:[['web','Operador','https://www.instagram.com/rio.air.tour/'],['video','TikTok','https://www.tiktok.com/@foodbookec/video/7480323098303024389']]},
+   {h:'09:00',t:'Vuelo en helicóptero',fotos:['heli1','heli2','heli3','heli4'],x:'*Unos 20 minutos* sobre Barra, São Conrado, Leblon, Ipanema, el Cristo y la selva de Tijuca. Con traslado y embarque, hasta las 11:00.',brl:850,por:'por persona',apunta:'heli',min:4,falta:'Reconfirmar precio y helipuerto',l:[['web','Operador','https://www.instagram.com/rio.air.tour/'],['video','TikTok','https://www.tiktok.com/@foodbookec/video/7480323098303024389']]},
    {i:'cena',h:'11:30',t:'Algo de comer y traslado a Rocinha',r:["Musa Rio"],x:'20–45 min según el helipuerto'},
    {h:'12:30',t:'Rocinha con guía local',fotos:['roc1','roc2','rocinha','rocinha2'],x:'Unas tres horas de arte, comida, historias y vistas, *contadas por gente que vive ahí*.',brl:170,por:'por persona',extra:['Video con dron',150],falta:'Si tour y dron se cobran por persona',l:[['chat','WhatsApp',TOURS],['mapa','Mapa',mapa('Rocinha, Rio de Janeiro')],['video','TikTok','https://www.tiktok.com/@cokeurban/video/7543611037568748822']]},
    {i:'cena',h:'Atardecer',t:'Rooftop y algo de comer',r:['Isabel Lounge','Spirit Copa Bar','Musa Rio']},
@@ -146,7 +148,7 @@ const COSTOS = [
  {dia:6, id:'jardin', t:'Jardín Botánico', brl:80, tipo:'plan'},
  {dia:6, id:'yate', t:'Yacht Sunset Party', brl:150, brl2:180, tipo:'plan'},
  {dia:7, id:'dois', t:'Amanecer en Dois Irmãos', d:'Precio de 2025', brl:150, tipo:'plan'},
- {dia:7, id:'heli', t:'Helicóptero', brl:850, tipo:'plan'},
+ {dia:7, id:'heli', t:'Helicóptero', brl:850, tipo:'opc', d:'Mínimo 4 personas para este precio'},
  {dia:7, id:'rocinha', t:'Rocinha con guía', brl:170, tipo:'plan'},
  {dia:7, id:'dron', t:'Video con dron en Rocinha', brl:150, tipo:'opc'},
  {dia:8, id:'gavea', t:'Opción 1: guía a Pedra da Gávea', d:'Precio de 2025', brl:150, tipo:'opc'},
